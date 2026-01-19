@@ -1,2 +1,14 @@
 # Netflix-Movies-Data-Analysis
-This project performs exploratory data analysis (EDA) on a Netflix movies dataset using Python. It includes data loading, cleaning, date conversion, descriptive statistics, and visualization using Pandas and Matplotlib.
+This repository contains a Jupyter Notebook that analyzes Netflix movie data using Python. The project focuses on loading Excel data, cleaning columns, converting release dates, exploring popularity and vote metrics, and generating insights through descriptive statistics and visualizations.
+
+Tech Skill
+
+Python
+
+Pandas
+
+NumPy
+
+Matplotlib
+
+Jupyter Notebook
